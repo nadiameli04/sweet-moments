@@ -1,0 +1,51 @@
+/* ==========================================================================
+   Sweet Moments - Paleta de Colores Pastel y Tokens de Diseño
+   Archivo compartido por todas las secciones del proyecto.
+   ========================================================================== */
+
+:root {
+  /* Paleta Principal */
+  --color-pink-light: #f9e4e8;
+  --color-pink-soft: #f5d3da;
+  --color-pink-accent: #d88b9d;
+  --color-pink-deep: #be6b7f;
+
+  --color-white: #ffffff;
+  --color-cream: #fdfbf8;
+  --color-beige-light: #f6efe7;
+  --color-beige-medium: #ebdccc;
+  --color-beige-border: #e5d5c5;
+
+  --color-coffee-soft: #8d6b58;
+  --color-coffee-hover: #755645;
+  --color-coffee-dark: #4f3a30;
+  --color-coffee-muted: #7f6a60;
+
+  /* Estados */
+  --color-success-bg: #edf7f0;
+  --color-success-border: #b8dfc4;
+  --color-success-text: #2c6742;
+
+  --color-error-bg: #fdf0f2;
+  --color-error-border: #efc0c9;
+  --color-error-text: #b43c52;
+
+  /* Tipografía (sin servicios externos) */
+  --font-display: 'Georgia', 'Palatino Linotype', 'Book Antiqua', serif;
+  --font-body: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+
+  /* Bordes y Sombras */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 9999px;
+
+  --shadow-sm: 0 4px 14px rgba(79, 58, 48, 0.06);
+  --shadow-md: 0 10px 30px rgba(79, 58, 48, 0.09);
+  --shadow-lg: 0 18px 42px rgba(79, 58, 48, 0.13);
+
+  /* Espaciado y Ancho */
+  --max-width: 1180px;
+  --transition-fast: 0.2s ease;
+  --transition-smooth: 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}

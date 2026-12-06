@@ -1,0 +1,170 @@
+@import './styles/variables.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-cream);
+  color: var(--color-coffee-dark);
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  color: var(--color-coffee-dark);
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+/* Utilidades compartidas */
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.section-header {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 2.5rem;
+}
+
+.section-eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-pink-deep);
+  background-color: var(--color-pink-light);
+  padding: 0.35rem 0.95rem;
+  border-radius: var(--radius-pill);
+  margin-bottom: 0.85rem;
+}
+
+.section-title {
+  font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+  margin-bottom: 0.65rem;
+}
+
+.section-subtitle {
+  color: var(--color-coffee-muted);
+  font-size: 1rem;
+}
+
+/* Botones globales reutilizables */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.78rem 1.5rem;
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: transform var(--transition-fast), background-color var(--transition-fast),
+    box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn-primary {
+  background-color: var(--color-coffee-soft);
+  color: var(--color-white);
+  box-shadow: 0 6px 16px rgba(141, 107, 88, 0.25);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-coffee-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(117, 86, 69, 0.3);
+}
+
+.btn-pink {
+  background-color: var(--color-pink-accent);
+  color: var(--color-white);
+  box-shadow: 0 6px 16px rgba(216, 139, 157, 0.3);
+}
+
+.btn-pink:hover {
+  background-color: var(--color-pink-deep);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background-color: var(--color-white);
+  color: var(--color-coffee-dark);
+  border: 1.5px solid var(--color-beige-border);
+}
+
+.btn-outline:hover {
+  background-color: var(--color-beige-light);
+  border-color: var(--color-coffee-soft);
+}
+
+.btn-soft {
+  background-color: var(--color-pink-light);
+  color: var(--color-coffee-dark);
+}
+
+.btn-soft:hover {
+  background-color: var(--color-pink-soft);
+}
+
+/* Animación de entrada */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeInUp 0.38s ease both;
+}
